@@ -1,6 +1,6 @@
 # **代码规范与审核流程**
 
-> 编码规范：[阿里巴巴Java开发手册终极版v1.3.0.pdf](https://www.w3cschool.cn/alibaba_java/)
+> 编码规范：<a href="https://www.w3cschool.cn/alibaba_java" target="_blank">阿里巴巴Java开发手册终极版v1.3.0.pdf</a>
 
 #### **为什么要制定规范**
 
@@ -19,8 +19,8 @@
 示例:
 
 ```
-[feat]增加企业微信自动化配置功能(https://github.com/easywecom/easyWeCom_Dashboard/issues/2)
-[fix]修复项目重启导致需要重新登录问题(https://github.com/easywecom/easyWeCom_Dashboard/issues/2)[docs]修改初始化数据库脚本(https://github.com/easywecom/easyWeCom_Dashboard/issues/2)
+[feat]增加企业微信自动化配置功能(https://github.com/lianluoyi/easyink_Dashboard/issues/2)
+[fix]修复项目重启导致需要重新登录问题(https://github.com/lianluoyi/easyink_Dashboard/issues/2)[docs]修改初始化数据库脚本(https://github.com/lianluoyi/easyink_Dashboard/issues/2)
 ```
 
 Type 类型必须是下面之一，并且为小写:
@@ -72,7 +72,7 @@ ALTER TABLE `we_flower_customer_rel` MODIFY COLUMN `status` char(2) NOT NULL DEF
 ✅ 正确
 
 ```sql
--- author 2021.xx.xx 客户员工关系表字段status增加注释((https://github.com/easywecom/easyWeCom_Dashboard/issues/2)
+-- author 2021.xx.xx 客户员工关系表字段status增加注释((https://github.com/lianluoyi/easyink_Dashboard/issues/2)
 ALTER TABLE `we_flower_customer_rel` MODIFY COLUMN `status` char(2) NOT NULL DEFAULT '0' COMMENT '状态（0正常 1删除流失 2员工删除用户）';
 ```
 
