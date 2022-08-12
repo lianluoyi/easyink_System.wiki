@@ -1,16 +1,16 @@
 # **贡献指南**
 
-这篇指南会指导你如何为 easyWeCom 贡献一份自己的力量，请在提 issue 或者 pull request 之前仔细阅读一遍这篇指南。
+这篇指南会指导你如何为 EasyInk 贡献一份自己的力量，请在提 issue 或者 pull request 之前仔细阅读一遍这篇指南。
 
 #### **行为准则**
 
-我们有一份<a href="https://github.com/easywecom/easyWeCom_System/wiki/CODE_OF_CONDUCT.md" target="_blank">行为准则</a>，希望所有的贡献者都能遵守，请花时间阅读一遍全文以确保你能明白哪些是可以做的，哪些是不可以做的。
+我们有一份<a href="https://gitee.com/lianluoyi/easyink_Sidebar/wikis/CODE_OF_CONDUCT.md" target="_blank">行为准则</a>，希望所有的贡献者都能遵守，请花时间阅读一遍全文以确保你能明白哪些是可以做的，哪些是不可以做的。
 
 #### **开发流程**
 
-我们所有的工作都会放在 <a href="https://github.com/easywecom/easyWeCom_System" target="_blank">GitHub</a>上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review，也非常欢迎各位开发者 Review 并参与讨论。
+我们所有的工作都会放在 <a href="https://gitee.com/lianluoyi/easyink_Sidebar" target="_blank">Gitee</a>上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review，也非常欢迎各位开发者 Review 并参与讨论。
 
-参考资料： <a href="https://github.com/easywecom/easyWeCom_System/wiki/CODING_STYLE.md" target="_blank">代码规范与审核流程</a>
+参考资料： <a href="https://gitee.com/lianluoyi/easyink_Sidebar/wikis/CODING_STYLE.md" target="_blank">代码规范与审核流程</a>
 
 #### **分支管理**
 
@@ -24,7 +24,7 @@
 
 #### **Bugs**
 
-我们使用<a href="https://github.com/easywecom/easyWeCom_System/issues" target="_blank">GitHub Issues</a>来做 bug 追踪。 如果你想要你发现的 bug 被快速解决，最好的办法就是使用这个 <a href="https://easywecom.github.io" target="_blank">模板</a>   提供bug相关信息，为了bug能够快速被解决，我们希望 **信息提供得尽可能完整** 。
+我们使用<a href="https://gitee.com/lianluoyi/easyink_Sidebar/issues" target="_blank">Gitee Issues</a>来做 bug 追踪。 如果你想要你发现的 bug 被快速解决，最好的办法就是使用这个 <a href="https://gitee.com/lianluoyi/easyink_Sidebar/issues/new" target="_blank">模板</a>   提供bug相关信息，为了bug能够快速被解决，我们希望 **信息提供得尽可能完整** 。
 
 在反馈 bug 之前，需要经过以下两个流程：
 
@@ -34,7 +34,7 @@
 
 #### **新增功能**
 
-如果你有改进我们现有的功能或者新增功能的想法，我们同样推荐你使用我们提供的<a href="https://easywecom.github.io" target="_blank">模板</a>来新建一个添加新功能的 issue 。
+如果你有改进我们现有的功能或者新增功能的想法，我们同样推荐你使用我们提供的<a href="https://gitee.com/lianluoyi/easyink_Sidebar/issues/new" target="_blank">模板</a>来新建一个添加新功能的 issue 。
 
 在新建 issue 之前，需要先搜索已有的issue，确认这是首次提出的优化建议或新增功能，避免出现两个或多个相同描述的issue 。
 
@@ -52,7 +52,7 @@
 
 #### **参与讨论**
 
-可以到 easyWeCom 的 Discussions 板块参与讨论。
+可以到 EasyInk 的 Discussions 板块参与讨论。
 
 可以加入我们的企业微信群，与我们的技术人员和其他贡献者一起讨论。
 
